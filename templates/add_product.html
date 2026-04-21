@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="text-2xl mb-4">Add Product</h1>
+
+<form method="POST" class="space-y-3">
+
+<input name="name" placeholder="Name" class="w-full p-2 text-black">
+<input name="sku" placeholder="SKU" class="w-full p-2 text-black">
+<input name="category" placeholder="Category" class="w-full p-2 text-black">
+<input name="price" placeholder="Price" class="w-full p-2 text-black">
+<input name="stock" placeholder="Stock" class="w-full p-2 text-black">
+
+<button class="bg-green-500 px-4 py-2 rounded">Add Product</button>
+
+</form>
+
+{% endblock %}
